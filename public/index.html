@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Barber — Booking</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="brand-mark">MB</div>
+      <div>
+        <p class="eyebrow">MY BARBER</p>
+        <h1 id="shop-name">Barber appointment</h1>
+        <p id="shop-address" class="muted">Shop details loading…</p>
+      </div>
+    </header>
+
+    <section class="panel">
+      <h2>अपॉइंटमेंट बुक करें</h2>
+      <form id="booking-form">
+        <label>सेवा
+          <select id="service" required>
+            <option value="">सेवा चुनें</option>
+          </select>
+        </label>
+        <div class="two-col">
+          <label>तारीख
+            <input id="booking-date" type="date" required>
+          </label>
+          <label>समय
+            <select id="booking-time" required>
+              <option value="">समय चुनें</option>
+            </select>
+          </label>
+        </div>
+        <label>आपका नाम
+          <input id="customer-name" type="text" autocomplete="name" required>
+        </label>
+        <label>मोबाइल नंबर
+          <input id="customer-phone" type="tel" inputmode="tel" autocomplete="tel" required>
+        </label>
+        <button type="submit" id="submit-button">बुकिंग कन्फर्म करें</button>
+        <p id="message" class="message" role="status"></p>
+      </form>
+    </section>
+    <footer>Powered by My Barber</footer>
+  </main>
+</body>
+</html>
