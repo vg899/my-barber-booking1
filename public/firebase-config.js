@@ -1,9 +1,11 @@
-// Firebase Console → Project settings → Your apps → Web app से values भरें.
+
+// Firebase Web app configuration
 export const firebaseConfig = {
-  apiKey: "PASTE_YOUR_FIREBASE_WEB_API_KEY",
+  apiKey: "AIzaSyDOlWrS-Aatm7JpeaZeX6i437VIMDhU-VU",
   authDomain: "my-barber-d6775.firebaseapp.com",
   projectId: "my-barber-d6775",
   storageBucket: "my-barber-d6775.firebasestorage.app",
-  messagingSenderId: "PASTE_YOUR_SENDER_ID",
-  appId: "PASTE_YOUR_APP_ID"
+  messagingSenderId: "684538155397",
+  appId: "1:684538155397:web:367a27b0251960bdc2b4ec",
+  measurementId: "G-VS7QFT6K4S"
 };
